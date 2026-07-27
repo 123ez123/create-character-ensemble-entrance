@@ -1,0 +1,4 @@
+interface:
+  display_name: "角色群像帅气登场"
+  short_description: "把一张角色群像图改写成15秒高燃逐人亮相与最终集结视频提示词"
+  default_prompt: "使用 $create-character-ensemble-entrance，把我上传的角色群像图设计成15秒逐人高燃登场并最终集结的视频提示词。"
